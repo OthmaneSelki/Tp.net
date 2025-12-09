@@ -1,0 +1,29 @@
+﻿@model List<CorrectionTodo.Models.Todo>
+
+<h2>Liste des Todos</h2>
+
+<a class="btn btn-primary" href="/Todos/Add">Ajouter</a>
+
+<table class="table">
+    <tr>
+        <th>Libelle</th>
+        <th>Description</th>
+        <th>Date limite</th>
+        <th>État</th>
+        <th>Actions</th>
+    </tr>
+
+    @for (int i = 0; i < Model.Count; i++)
+    {
+        <tr>
+            <td>@Model[i].Libelle</td>
+            <td>@Model[i].Description</td>
+            <td>@Model[i].DateLimite.ToShortDateString()</td>
+            <td>@Model[i].State</td>
+            <td>
+                <a class="btn btn-warning" href="/Todos/Edit/@i">Modifier</a>
+                <a class="btn btn-danger" href="/Todos/Delete/@i">Supprimer</a>
+            </td>
+        </tr>
+    }
+</table>

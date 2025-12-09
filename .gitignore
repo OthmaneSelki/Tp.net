@@ -1,0 +1,40 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+bin/
+obj/
+out/
+
+# Rider
+.idea/
+
+# ReSharper
+_ReSharper*/
+*.DotSettings.user
+
+# Visual Studio Code
+.vscode/
+
+# NuGet
+*.nupkg
+packages/
+*.snupkg
+.nuget/
+
+# Backup & cache files
+*.cache
+*.log
+*.tlog
+*.lastbuildstate
+
+# Others
+*.pdb
+*.exe
+*.dll
+*.idb
+ 
